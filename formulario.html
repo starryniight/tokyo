@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="icon" type="image/png" href="torii-gate.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="./css/uicons-brands.css">
+    <link rel="stylesheet" href="./css/webfonts/uicons-regular-straight.css">
+    <link rel="stylesheet" href="./css/uicons-regular-straight.css">
+    <link rel="stylesheet" href="./css/webfonts/uicons-brands.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="dm-sans-cuerpo">
+
+    <header id="main-header">
+        <div class="container row align-items-center flex">
+            <h1 id="logo" class="col-2"><a href="index.html">Tokyo</a></h1>
+            <label for="menu-toggle" class="menu-toggle-label flex align-items-center justify-content-center">
+                <i class="fi fi-rr-menu-burger"></i>
+            </label>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <nav class="main-navegation col-10">
+                <ul class="align-items-center flex">
+                    <li class="underlineoff"><a href="index.html">Inicio</a></li>
+                    <li class="underlineoff"><a href="itinerario.html">Excursiones</a></li>
+                    <li class="underlineoff"><a href="informacion.html">Guía del Viajero</a></li>
+                    <li class="btn-reserva align-items-center flex"><a href="#contacto">Reservá ya</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="flex justify-content-center align-items-center nav-hero">
+        <section id="contacto" class="flex w-100 h-100 nav-hero">
+            <div class="flex container w-100">
+                <div class="contacto-info col-6">
+                <h2>Contáctanos</h2>
+                <p>
+                    Estamos aquí para ayudarte a planear tu viaje soñado a Tokio.
+                </p>
+                <p>¡Podes elegir contactarnos vos, o rellena el formulario y deja que lo hagamos nosotros!</p>
+                <ul>
+                    <li><strong>Medios de Contacto:</strong></li>
+                    <li> Gmail: hola@viajesatokyo.com</li>
+                    <li> Telefono: +54 11 2191 1091</li>
+                    <li><strong>Nos encontramos en:</strong></li>
+                    <li> Buenos Aires, Argentina</li>
+                    <li><strong>Visitanos!</strong></li>
+                    <li> Lunes a Viernes de <strong>9:00 a 18:00 <abbr title="horas">hs</abbr></strong></li>
+                </ul>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3347.3637713961148!2d-68.87917552371553!3d-32.96780317358453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x967e09d664803cdd%3A0x2256addcd5d8651f!2sTOKIO%20VIAJES!5e0!3m2!1ses-419!2sar!4v1782973599534!5m2!1ses-419!2sar" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+
+                <form class="contacto-form col-6 flex" action="gracias.html" method="get">
+                    <div class="fila">
+                        <div class="campo">
+                        <label for="usuario">Nombre de usuario*</label>
+                        <input type="text" id="usuario" name="usuario" required>
+                        </div>
+                        <div class="campo">
+                        <label for="clave">Contraseña*</label>
+                        <input type="password" id="clave" name="clave" minlength="6" required>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                        <label for="nombre">Nombre*</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        </div>
+
+                        <div class="campo">
+                        <label for="apellido">Apellido*</label>
+                        <input type="text" id="apellido" name="apellido" required>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                        <label for="telefono">Número de teléfono*</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                        </div>
+
+                        <div class="campo">
+                        <label for="email">Correo electrónico*</label>
+                        <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div id="genero" class="fila">
+                        <div class="campo">
+                            <label>Sexo</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="sexo" value="fem" required><abbr title="Femenino">Fem</abbr></label>
+                                <label><input type="radio" name="sexo" value="masc" required><abbr title="Masculino">Masc</abbr></label>
+                                <label><input type="radio" name="sexo" value="prefierono" required>Prefiero no decirlo</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                        <label for="fechaNacimiento">Fecha de nacimiento</label>
+                        <input type="date" id="fechaNacimiento" name="fechaNacimiento">
+                        </div>
+                        <div class="campo">
+                        <label for="provincia">Provincia</label>
+                        <select id="provincia" name="provincia">
+                            <option value="">Seleccione una provincia</option>
+                            <option>Buenos Aires</option>
+                            <option>Córdoba</option>
+                            <option>Santa Fe</option>
+                            <option>Mendoza</option>
+                            <option>Tucumán</option>
+                            <option>Otra</option>
+                        </select>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label>Intereses de viaje</label>
+
+                        <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="intereses[]" value="cultura">
+                            Cultura
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="intereses[]" value="gastronomia">
+                            Gastronomía
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="intereses[]" value="aventura">
+                            Aventura
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="intereses[]" value="tecnologia">
+                            Tecnología
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="intereses[]" value="compras">
+                            Compras
+                        </label>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label>¿Cómo nos conociste?</label>
+
+                        <div class="radio-group">
+                        <label>
+                            <input type="radio" name="origen" value="google">
+                            Google
+                        </label>
+
+                        <label>
+                            <input type="radio" name="origen" value="redes">
+                            Redes Sociales
+                        </label>
+
+                        <label>
+                            <input type="radio" name="origen" value="recomendacion">
+                            Recomendación
+                        </label>
+
+                        <label>
+                            <input type="radio" name="origen" value="otro">
+                            Otro
+                        </label>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label>¿Has viajado a Japón anteriormente?</label>
+
+                        <div class="radio-group">
+                        <label>
+                            <input type="radio" name="japon" value="si">
+                            Sí
+                        </label>
+
+                        <label>
+                            <input type="radio" name="japon" value="no">
+                            No
+                        </label>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Cuéntanos sobre tu viaje ideal</label>
+                        <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="6"
+                        placeholder="Escribe tu consulta aquí..."
+                        ></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="archivo">
+                        Adjunta archivos (pasaporte, itinerario, documentos, etc.)
+                        </label>
+                        <input
+                        type="file"
+                        id="archivo"
+                        name="archivo"
+                        multiple
+                        >
+                    </div>
+
+                <button class="col-12" type="submit">
+                    Enviar mensaje
+                </button>
+
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+                <ul class="flex justify-content-center align-items-center">
+                    <li class="col-4 pb-3">
+                        <a href="./index.html"><img class="w-75" src="./imagenes/tokyotravellogo.png" alt="Tokyo Travel logo"></a>
+                        <p>Tu guía descubrir lo mejor de Tokio.</p>
+                        <p>Excursiones, experiences y lugares únicos.</p>
+                    </li>
+                    <li class="col-4 align-items-center rapidos">
+                        <p>Enlaces rápidos:</p>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="itinerario.html">Excursiones</a></li>
+                            <li><a href="informacion.html">Guía del Viajero</a></li>
+                            <li><a href="#">Contacto</a></li>
+                        </ul>
+                    </li>
+                    <li class="col-4">
+                        <p>Seguinos</p>
+                        <ul class="social-links flex">
+                            <li class="links"><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fi fi-brands-instagram"></i></a></li>
+                            <li class="links"><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fi fi-brands-facebook"></i></a></li>
+                            <li class="links"><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fi fi-brands-youtube"></i></a></li>
+                            <li class="links"><a href="https://wa.me/1121911091" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fi fi-brands-whatsapp"></i></a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="copyright">© Tokyo Travel. Todos los derechos reservados.</p>
+                <p class="copyright-noline">Biagioni Lourdes, Maquetado y desarrollo web, Carlos Ferrer, Escuela Da vinci, 2026</p>
+        </div>
+    </footer>
+
+    <a class="to-top" href="#">
+        <i class="fi fi-rr-angle-small-up flex align-items-center justify-content-center"></i>
+    </a> 
+</body>
+</html>

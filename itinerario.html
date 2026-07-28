@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excursiones</title>
+    <link rel="icon" type="image/png" href="torii-gate.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="./css/uicons-brands.css">
+    <link rel="stylesheet" href="./css/webfonts/uicons-regular-straight.css">
+    <link rel="stylesheet" href="./css/uicons-regular-straight.css">
+    <link rel="stylesheet" href="./css/webfonts/uicons-brands.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="dm-sans-cuerpo">
+
+    <header id="main-header">
+        <div class="container row align-items-center flex">
+            <h1 id="logo" class="col-2"><a href="#inicio">Tokyo</a></h1>
+            <label for="menu-toggle" class="menu-toggle-label flex align-items-center justify-content-center">
+                <i class="fi fi-rr-menu-burger"></i>
+            </label>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">            
+            <nav class="main-navegation col-10">
+                <ul class="align-items-center flex">
+                    <li class="underlineoff"><a href="index.html">Inicio</a></li>
+                    <li class="underlineoff"><a href="#hero-excursiones">Excursiones</a></li>
+                    <li class="underlineoff"><a href="informacion.html">Guía del Viajero</a></li>
+                    <li class="btn-reserva align-items-center flex"><a href="formulario.html">Reservá ya</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero-excursiones" class="flex nav-hero">
+            <div class="container flex">
+                <div id="card-hero" class="col-6 flex">
+                    <div id="card-top">
+                        <h2 id="nored">Descubrí Tokio</h2>
+                        <h3 id="red-text">a tu manera</h3>
+                        <p>Excursiones diseñadas para que vivas lo mejor de la ciudad, con itinerarios pensados para <strong>cada tipo de viajero</strong>.</p>
+                    </div>
+                    <ul>
+                        <li class="flex">
+                            <div class="icono flex" aria-hidden="true">
+                                <i class="fi fi-rr-map flex align-items-center justify-content-center"></i>
+                            </div>
+                            <div class="cont-hero-excursiones">
+                                <h3>Itinerarios Completos</h3>
+                                <p>Rutas seleccionadas por <strong>expertos</strong> para no perderte de nada.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <div class="icono flex" aria-hidden="true">
+                                <i class="fi fi-rr-user flex align-items-center justify-content-center"></i>
+                            </div>
+                            <div class="cont-hero-excursiones">
+                                <h3>Guías locales</h3>
+                                <p>Profesionales que <strong>hablen tu idioma</strong> y conocen cada detalle.</p>
+                            </div>
+                        </li>
+                        <li class="flex">
+                            <div class="icono flex" aria-hidden="true">
+                                <i class="fi fi-rr-calendar flex align-items-center justify-content-center"></i>
+                            </div>
+                            <div class="cont-hero-excursiones">
+                                <h3>Reserva fácil y segura</h3>
+                                <p>Elegí tu excursión, reservá <em>online</em> y disfrutá <strong>sin preocupaciones</strong>.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div id="titulo-hero-excursiones" class="col-6 flex">
+                    <h2>Excursiones y experiencias únicas en Tokio</h2>
+                    <a class="btn flex" href="#elegidos">Conoce más</a>
+                </div>
+            </div>
+        </section>
+        <section id="elegidos">
+            <div class="container">
+                <h2>Nuestros planes más elegidos</h2>
+                <p>Elegí la experiencia que <strong>mejor se adapte</strong> a tu viaje.</p>
+                <ul class="flex">
+
+                    <li class="col-3 flex">
+                        <div class="cards-elegidos w-100 h-100">
+                            <div class="imagenes-container">
+                                <img src="./imagenes/cards/esencial.png" alt="Tour Tokio Esencial">
+                            </div>
+                            <div class="text-interno">
+                                <h3>Tokio Esencial</h3>
+                                <p>Tour de <strong>medio día</strong> de una duración aproximada de 4 horas.</p>
+                                <p>Incluye:</p>
+                                <ul>
+                                    <li>Asakusa</li>
+                                    <li>Shibuya</li>
+                                    <li>Harajuku</li>
+                                </ul>
+                                <div class="flex precio-boton">
+                                    <h4 class="col-6">USD 49</h4>
+                                    <a class="btn-excursiones btn-green flex col-6" href="#tarjeta-verde">Ver detalles</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col-3 flex">
+                        <div class="cards-elegidos  w-100 h-100">
+                            <div class="imagenes-container">
+                                <img src="./imagenes/cards/clasico.jpg" alt="Tour Tokio Clásico">
+                            </div>
+                            <div class="text-interno">
+                                <h3>Tokio Clásico</h3>
+                                <p>Tour de <strong>día completo</strong> con una duración aproximada de 8 horas.</p>
+                                <p>Incluye:</p>
+                                <ul>
+                                    <li>Asakusa</li>
+                                    <li>Tokyo Skytree</li>
+                                    <li>Shinjuku</li>
+                                    <li>Meiji Shrine</li>
+                                </ul>
+                                <div class="flex precio-boton">
+                                    <h4 class="col-6">USD 89</h4>
+                                    <a class="btn-excursiones btn-blue flex col-6" href="#tarjeta-azul">Ver detalles</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col-3 flex">
+                        <div class="cards-elegidos  w-100 h-100">
+                            <div class="imagenes-container">
+                                <img src="./imagenes/cards/premium.jpg" alt="Tour Tokio Premium">
+                            </div>
+                            <div class="text-interno">
+                                <h3>Tokio Premium</h3>
+                                <p>Tour de día completo con una duración aproximada de <strong>más de 8 horas</strong>.</p>
+                                <p>Incluye:</p>
+                                <ul>
+                                    <li>Guía privada</li>
+                                    <li>Transporte</li>
+                                    <li>Recorrido personalizado</li>
+                                </ul>
+                                <div class="flex precio-boton">
+                                    <h4 class="col-6">USD 159</h4>
+                                    <a class="btn-excursiones btn-red flex col-6" href="#tarjeta-roja">Ver detalles</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="col-3 flex">
+                        <div class="cards-elegidos cards-elegidos-cta w-100 h-100">
+                            <div class="imagenes-container">
+                                <img src="./imagenes/cards/excursiones.webp" alt="">
+                            </div>
+                            <div class="text-interno">
+                                <h3>Excursiones personalizadas</h3>
+                                <p>Diseñamos una experiencia a tu medida, adaptada a tus intereses, tiempo y presupuesto.</p>
+                                <p>Incluye:</p>
+                                <ul>
+                                    <li>Itinerario <strong>100% personalizado</strong></li>
+                                    <li>Guías locales expertos</li>
+                                    <li><strong>Flexibilidad total</strong></li>
+                                </ul>
+                                <a class="btn-excursiones btn-dark flex" href="formulario.html">Contactate ya</a>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>        
+        </section>
+        <section id="itinerarios">
+            <div class="container">
+                <div class="itinerarios-titulo">
+                    <h2 id="itinerarios-heading">Itinerarios detallados</h2>
+                    <p>Conocé el recorrido completo de cada plan y elegí el plan que más te guste.</p>
+                </div>
+                <ul>
+                    <li id="tarjeta-verde">
+                        <div id="esencial" class="header-verde flex">
+                            <div class="titulo-flex">
+                                <i class="fi fi-rs-lanterns flex"></i>
+                                <h3>Tokio Esencial</h3>
+                            </div>
+                            <p>4 horas <abbr title="aproximadamente">aprox</abbr>.</p>
+                        </div>
+
+                        <div class="cuerpo-tarjeta flex">
+                            
+                            <div class="col-izq flex-columna">
+                                <img src="./imagenes/cards/esencial.png" alt="Cerezos en Tokio" class="img-itinerario">
+                                <a class="btn-mapa btn-mapa-verde" href="https://www.google.com/maps">Mira el recorrido en Google maps</a>
+                            </div>
+
+                            <div class="col-centro">
+                                <ol class="lista-pasos">
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Asakusa</h4>
+                                            <p>Visitamos el templo Senso-ji y la calle Nakamise, llena de <strong>tiendas tradicionales</strong>.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Shibuya crossing</h4>
+                                            <p>Caminamos por el <strong>famoso cruce peatonal</strong> y exploramos sus alrededores.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Harajuku</h4>
+                                            <p>Recorremos Takeshita Street y descubrimos la <strong>cultura juvenil</strong> japonesa.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Omotesando <span>(opcional)</span></h4>
+                                            <p>Tiempo libre para pasear por una de las avenidas <strong>más elegantes</strong> de Tokio.</p>
+                                        </div>
+                                        <span class="tiempo-paso">30 min.</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="col-der flex-columna">
+                                <div class="caja-info-extra">
+                                    <h4>¿Qué incluye este plan?</h4>
+                                    <ul>
+                                        <li>Guía en español</li>
+                                        <li><strong>Recorrido a pie</strong></li>
+                                        <li>Asistencia durante el tour</li>
+                                    </ul>
+                                    <h4 class="mt-2">No incluye:</h4>
+                                    <ul>
+                                        <li>Comidas</li>
+                                        <li>Transporte (opcional)</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="caja-precio flex">
+                                    <div class="texto-precio">
+                                        <h4>USD 49</h4>
+                                        <p>por persona</p>
+                                    </div>
+                                    <a class="btn-reservar btn-reservar-verde" href="formulario.html">Reservar ahora</a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </li>
+                    <li id="tarjeta-azul">
+                        <div class="header-azul flex">
+                            <div class="titulo-flex">
+                                <i class="fi fi-rs-torii-gate flex"></i>
+                                <h3>Tokio Clásico</h3>
+                            </div>
+                            <p>8 horas <abbr title="aproximadamente">aprox</abbr>.</p>
+                        </div>
+                        <div class="cuerpo-tarjeta flex">
+                            <div class="col-izq flex-columna">
+                                <img src="./imagenes/cards/clasico.jpg" alt="Templo Tokio Clásico" class="img-itinerario">
+                                <a class="btn-mapa btn-mapa-azul" href="#">Mira el recorrido en Google maps</a>
+                            </div>
+                            <div class="col-centro">
+                                <ol class="lista-pasos">
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Asakusa</h4>
+                                            <p>Visitamos el templo Sensō-ji y paseo por la calle Nakamise.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Shibuya Crossing</h4>
+                                            <p>Caminamos por el famoso cruce peatonal y exploramos sus alrededores.</p>
+                                        </div>
+                                        <span class="tiempo-paso">90 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Shinjuku</h4>
+                                            <p>Subimos al mirador para disfrutar de las mejores <strong>vistas panorámicas</strong> de Tokio.</p>
+                                        </div>
+                                        <span class="tiempo-paso">90 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Meiji Shrine</h4>
+                                            <p>Paseo por este santuario <strong>rodeado de naturaleza</strong> en el corazón de la ciudad.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="col-der flex-columna">
+                                <div class="caja-info-extra">
+                                    <h4>¿Qué incluye este plan?</h4>
+                                    <ul>
+                                        <li>Guía en español</li>
+                                        <li>Recorrido a pie</li>
+                                        <li>Asistencia y transporte durante el tour</li>
+                                        <li>Entradas</li>
+                                    </ul>
+                                    <h4 class="mt-2">No incluye:</h4>
+                                    <ul>
+                                        <li>Comidas</li>
+                                        <li>Transporte (opcional)</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="caja-precio flex">
+                                    <div class="texto-precio">
+                                        <h4>USD 89</h4>
+                                        <p>por persona</p>
+                                    </div>
+                                    <a class="btn-reservar btn-reservar-azul" href="formulario.html">Reservar ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li id="tarjeta-roja">
+                        <div class="header-rojo flex">
+                            <div class="titulo-flex">
+                                <i class="fi fi-rs-crown flex"></i>
+                                <h3>Tokio Premium</h3>
+                            </div>
+                            <p>8 horas <abbr title="aproximadamente">aprox</abbr>.</p>
+                        </div>
+                        <div class="cuerpo-tarjeta flex">
+                            
+                            <div class="col-izq flex-columna">
+                                <img src="./imagenes/cards/premium.jpg" alt="Templo Tokio Premium" class="img-itinerario">
+                                <a class="btn-mapa btn-mapa-rojo" href="#">Mira el recorrido en Google maps</a>
+                            </div>
+
+                            <div class="col-centro">
+                                <ol class="lista-pasos">
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Asakusa</h4>
+                                            <p>Visitamos el templo Sensō-ji y la calle Nakamise, llena de tiendas tradicionales.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Tokyo Skytree</h4>
+                                            <p>Subimos al mirador para disfrutar de las <strong>mejores vistas</strong> de la ciudad.</p>
+                                        </div>
+                                        <span class="tiempo-paso">90 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Shinjuku</h4>
+                                            <p>Recorrido por el <strong>vibrante barrio</strong> y tiempo libre para compras.</p>
+                                        </div>
+                                        <span class="tiempo-paso">90 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Mercado de tsukiji</h4>
+                                            <p>Experiencia gastronómica única en el mercado de pescado <strong>más famoso de Japón</strong>.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                    <li class="flex-paso">
+                                        <div class="texto-paso">
+                                            <h4>Meiji Shrine</h4>
+                                            <p>Conectamos con la naturaleza en este hermoso santuario.</p>
+                                        </div>
+                                        <span class="tiempo-paso">60 min.</span>
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <div class="col-der flex-columna">
+                                <div class="caja-info-extra">
+                                    <h4>¿Qué incluye este plan?</h4>
+                                    <ul>
+                                        <li><strong>Guía privado</strong></li>
+                                        <li><strong>Transporte privado</strong></li>
+                                        <li>Entradas</li>
+                                        <li>Itinerario personalizado</li>
+                                    </ul>
+                                    <h4 class="mt-2">No incluye:</h4>
+                                    <ul>
+                                        <li>Comidas</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="caja-precio flex">
+                                    <div class="texto-precio">
+                                        <h4>USD 159</h4>
+                                        <p>por persona</p>
+                                    </div>
+                                    <a class="btn-reservar btn-reservar-rojo" href="formulario.html">Reservar ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>        
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+                <ul class="flex justify-content-center align-items-center">
+                    <li class="col-4 pb-3">
+                        <a href="./index.html"><img class="w-75" src="./imagenes/tokyotravellogo.png" alt="Tokyo Travel logo"></a>
+                        <p>Tu guía descubrir lo mejor de Tokio.</p>
+                        <p>Excursiones, experiences y lugares únicos.</p>
+                    </li>
+                    <li class="col-4 align-items-center rapidos">
+                        <p>Enlaces rápidos:</p>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="#">Excursiones</a></li>
+                            <li><a href="informacion.html">Guía del Viajero</a></li>
+                            <li><a href="formulario.html">Contacto</a></li>
+                        </ul>
+                    </li>
+                    <li class="col-4">
+                        <p>Seguinos</p>
+                        <ul class="social-links flex">
+                            <li class="links"><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fi fi-brands-instagram"></i></a></li>
+                            <li class="links"><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fi fi-brands-facebook"></i></a></li>
+                            <li class="links"><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fi fi-brands-youtube"></i></a></li>
+                            <li class="links"><a href="https://wa.me/1121911091" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fi fi-brands-whatsapp"></i></a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="copyright">© Tokyo Travel. Todos los derechos reservados.</p>
+                <p class="copyright-noline">Biagioni Lourdes, Maquetado y desarrollo web, Carlos Ferrer, Escuela Da vinci, 2026</p>
+        </div>
+    </footer>
+    <a class="to-top" href="#">
+        <i class="fi fi-rr-angle-small-up flex align-items-center justify-content-center"></i>
+    </a>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía del Viajero</title>
+    <link rel="icon" type="image/png" href="torii-gate.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="./css/uicons-brands.css">
+    <link rel="stylesheet" href="./css/webfonts/uicons-regular-straight.css">
+    <link rel="stylesheet" href="./css/uicons-regular-straight.css">
+    <link rel="stylesheet" href="./css/webfonts/uicons-brands.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="dm-sans-cuerpo">
+    <header id="main-header">
+        <div class="container row align-items-center flex">
+            <h1 id="logo" class="col-2"><a href="#inicio">Tokyo</a></h1>
+            <label for="menu-toggle" class="menu-toggle-label flex align-items-center justify-content-center">
+                <i class="fi fi-rr-menu-burger"></i>
+            </label>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">            
+            <nav class="main-navegation col-10">
+                <ul class="align-items-center flex">
+                    <li class="underlineoff"><a href="index.html">Inicio</a></li>
+                    <li class="underlineoff"><a href="itinerario.html">Excursiones</a></li>
+                    <li class="underlineoff"><a href="#">Guía del Viajero</a></li>
+                    <li class="btn-reserva align-items-center flex"><a href="formulario.html">Reservá ya</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="hero-guia" class="p-relative nav-hero">
+            <div class="container flex align-items-center">
+                <div class="hero-guia-texto col-4">
+                    <p class="hero-guia-subtitulo">VIVÍ TOKIO</p>
+                    <p id="subpink" class="hero-guia-subtitulo">COMO UN LOCAL</p>
+                    <h2>GUÍA</h2>
+                    <h3>DEL VIAJERO</h3>
+                    <p>Todo lo que necesitás saber para disfrutar Tokio <strong>al máximo</strong>: información práctica, consejos, cultura y más.</p>
+                </div>
+                <div class="hero-guia-imagen">
+                    <img src="./imagenes/heroguia1.jpg" alt="Tokio de noche">
+                </div>
+            </div>
+        </section>
+        
+        <section id="guia-del-viajero" class="py-3">
+        <div class="container">
+            <h2 id="titulo-guia" class="hidden">Explorá nuestra Guía del Viajero</h2>
+            <ul class="row">
+                
+                <li class="col-6 flex gap-3 my-1">
+                    <a target="_blank" href="https://www.gotokyo.org/es/plan/tokyo-outline/index.html" class="card-link flex">
+                        <div class="contenido-guia w-50">
+                            <p class="subtitulos">01</p>
+                            <h3>Información esencial</h3>
+                            <p>Moneda, idioma, clima, <strong>enchufes</strong> y más.</p>
+                            <i class="fi fi-rr-angle-circle-right"></i>
+                        </div>
+                        <div class="w-50 contenedor-imagen">
+                            <img src="./imagenes/cards/escenciales.jpg" alt="Calles de Tokio" class="w-100 h-100">
+                        </div>
+                    </a>
+                </li>
+
+                <li class="col-6 flex gap-3 my-1">
+                    <a target="_blank" href="https://www.gotokyo.org/es/plan/getting-around/index.html" class="card-link flex">
+                        <div class="contenido-guia w-50">
+                            <p class="subtitulos">02</p>
+                            <h3>Cómo Moverse</h3>
+                            <p>Trenes, subtes, tarjetas y <em>tips</em> para <strong>ahorrar tiempo</strong>.</p>
+                            <i class="fi fi-rr-angle-circle-right"></i>
+                        </div>
+                        <div class="w-50 contenedor-imagen">
+                            <img src="./imagenes/cards/comomoverse.jpeg" alt="Tren en Tokio" class="w-100 h-100">
+                        </div>
+                    </a>
+                </li>
+
+                <li class="col-7 flex gap-3 my-1">
+                    <a target="_blank" href="https://www.gotokyo.org/es/plan/customs-manners/index.html" class="card-link flex">
+                        <div class="contenido-guia w-50">
+                            <p class="subtitulos">03</p>
+                            <h3>Costumbres y cultura</h3>
+                            <p>Claves para entender y <strong>respetar</strong> la cultura japonesa.</p>
+                            <i class="fi fi-rr-angle-circle-right"></i>
+                        </div>
+                        <div class="w-50 contenedor-imagen">
+                            <img src="./imagenes/cards/culturas.jpg" alt="Cultura japonesa" class="w-100 h-100">
+                        </div>
+                    </a>
+                </li>
+
+                <li class="col-5 flex gap-3 my-1">
+                    <a target="_blank" href="https://www.gotokyo.org/es/story/guide/best-times-to-visit/index.html" class="card-link flex">
+                        <div class="contenido-guia w-50">
+                            <p class="subtitulos">04</p>
+                            <h3>Cuándo Viajar</h3>
+                            <p><strong>Mejor época</strong>, clima y eventos imperdibles.</p>
+                            <i class="fi fi-rr-angle-circle-right"></i>
+                        </div>
+                        <div class="w-50 contenedor-imagen">
+                            <img src="./imagenes/cards/cuandoviajar.png" alt="Templo y cerezos" class="w-100 h-100">
+                        </div>
+                    </a>
+                </li>
+
+                <li class="col-5 flex gap-3 my-1">
+                    <a target="_blank" href="https://www.gotokyo.org/es/plan/tips-for-tokyo-sightseeing/index.html" class="card-link flex">
+                        <div class="contenido-guia w-50">
+                            <p class="subtitulos">05</p>
+                            <h3>Consejos útiles</h3>
+                            <p>Recomendaciones para una experiencia <strong>sin contratiempos</strong>.</p>
+                            <i class="fi fi-rr-angle-circle-right"></i>
+                        </div>
+                        <div class="w-50 contenedor-imagen">
+                            <img src="./imagenes/cards/tips.jpg" alt="Carteles en Tokio" class="w-100 h-100">
+                        </div>
+                    </a>
+                </li>
+
+                <li class="col-7 flex gap-3 my-1">
+                    <a target="_blank" href="https://www.gotokyo.org/es/see-and-do/drinking-and-dining/index.html" class="card-link flex">
+                        <div class="contenido-guia w-50">
+                            <p class="subtitulos">06</p>
+                            <h3>Dónde Comer</h3>
+                            <p>Descubrí la <strong>gastronomía de Tokio</strong>: platos típicos, mercados y restaurantes.</p>
+                            <i class="fi fi-rr-angle-circle-right"></i>
+                        </div>
+                        <div class="w-50 contenedor-imagen">
+                            <img src="./imagenes/cards/comida.jpg" alt="Ramen japonés" class="w-100 h-100">
+                        </div>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+        </section>
+        <aside id="dato-curioso" aria-label="Dato curioso sobre Tokio">
+            <div class="container">
+                <h3>¿Sabías qué?</h3>
+                <p>Tokio tiene más de <strong>5 millones de máquinas expendedoras</strong> repartidas por toda la ciudad (una cada 25 metros aproximadamente). Vas a encontrar desde café caliente hasta paraguas, y funcionan las 24 horas, incluso en las calles más tranquilas de los barrios residenciales.</p>
+            </div>
+        </aside> 
+        <section id="banner-contacto">
+            <div class="container">
+                <div id="banner-contacto-content" class="flex contactos-btn">
+                <div class="contenido-contacto col-8">
+                    <h3>¿Tenés dudas? Escribinos</h3>
+                    <p>Estamos para ayudarte a organizar tu <strong>viaje perfecto</strong> a Tokio.</p>
+                </div>
+                <div class="col-4 flex justify-content-center align-items-center">
+                    <a href="formulario.html" class="btn flex">Contactanos</a>
+                </div>
+                </div>
+            </div>
+        </section>
+    </main>   
+    <footer id="footer">
+        <div class="container">
+                <ul class="flex justify-content-center align-items-center">
+                    <li class="col-4 pb-3">
+                        <a href="./index.html"><img class="w-75" src="./imagenes/tokyotravellogo.png" alt="Tokyo Travel logo"></a>
+                        <p>Tu guía descubrir lo mejor de Tokio.</p>
+                        <p>Excursiones, experiences y lugares únicos.</p>
+                    </li>
+                    <li class="col-4 align-items-center rapidos">
+                        <p>Enlaces rápidos:</p>
+                        <ul>
+                            <li><a href="index.html">Inicio</a></li>
+                            <li><a href="itinerario.html">Excursiones</a></li>
+                            <li><a href="#">Guía del Viajero</a></li>
+                            <li><a href="formulario.html">Contacto</a></li>
+                        </ul>
+                    </li>
+                    <li class="col-4">
+                        <p>Seguinos</p>
+                        <ul class="social-links flex">
+                            <li class="links"><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fi fi-brands-instagram"></i></a></li>
+                            <li class="links"><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fi fi-brands-facebook"></i></a></li>
+                            <li class="links"><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fi fi-brands-youtube"></i></a></li>
+                            <li class="links"><a href="https://wa.me/1121911091" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fi fi-brands-whatsapp"></i></a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="copyright">© Tokyo Travel. Todos los derechos reservados.</p>
+                <p class="copyright-noline">Biagioni Lourdes, Maquetado y desarrollo web, Carlos Ferrer, Escuela Da vinci, 2026</p>
+        </div>
+    </footer>
+    <a class="to-top" href="#">
+        <i class="fi fi-rr-angle-small-up flex align-items-center justify-content-center"></i>
+    </a> 
+</body>
+</html>

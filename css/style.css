@@ -1,0 +1,2025 @@
+:root {
+    --rich-black: #131620; 
+    --dark-blue: #202E50; 
+    --off-white: #EAE7E4; 
+    --soft-grey: #969D9D; 
+    --dark-grey: #605B5F; 
+    --soft-pink: #DCAEA9; 
+    --terracote: #905D5D; 
+    --intense-red: #972b25; 
+    --red: #C73E3A; 
+    --light-blue: #87A5D1; 
+}
+
+* { padding: 0; margin: 0; box-sizing: border-box;}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 150px;
+}
+
+body {
+    color: var(--off-white);
+    background-color: var(--rich-black);
+    font-size: 1.125rem;
+}
+
+.dm-sans-cuerpo {
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Navegation Bar */
+
+#main-header {
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    background-color: #6b182a5d;
+    backdrop-filter: blur(4px) brightness(40%);
+    border-radius: 0 0 10px 10px;
+}
+
+#main-header div {
+    justify-content: space-between;
+}
+
+#main-header #logo {
+    font-size: 0;
+    height: 100px;
+    background-image: url("../imagenes/tokyotravellogo.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center center;
+}
+
+#main-header .main-navegation {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+#main-header .main-navegation ul {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+#main-header .main-navegation ul li a {
+    display: block;
+    color: var(--off-white);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 150px;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.5s;
+}
+
+#main-header .main-navegation ul li a:hover {
+    color: var(--soft-pink);
+}
+
+.underlineoff:hover {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    transition: 0.2s;
+}
+
+.btn-reserva {
+    background-color: #c73f3a5b;
+    border: 1px solid var(--red);
+    transition: 0.3s;
+    cursor: pointer;
+    width: 160px;
+    height: 60px; 
+    border-radius: 10px;
+    color: var(--off-white) !important;
+    text-decoration: none;
+}
+
+.btn-reserva:hover {
+    background-color: var(--intense-red);
+    box-shadow: 0 0 10px rgba(199, 62, 58, 0.5);
+}
+
+label[for="menu-toggle"] {
+    display: none;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+
+/* Hero section */
+
+#inicio {
+    background-image: url("../imagenes/fondohero.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    padding: 16rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+#herotokyo {
+    background-color: #202e5049;
+    backdrop-filter: blur(1.5px) brightness(40%);
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.266) 0px 1px 10px 5px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    transform: translateY(-90px);
+}
+
+#inicio #herotokyo h2 {
+    font-size: 7rem;
+    letter-spacing: 10px;
+    font-weight: 1000;
+    padding-bottom: 10px;
+    color: #DDDAC4;
+}
+
+#inicio #herotokyo article h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    padding-bottom: 10px;
+    color: #DDDAC4;
+    text-shadow: -5px 2px 5px rgba(0,0,0,0.9);
+}
+
+#inicio #herotokyo article #texto1 {
+    font-weight: 500;
+    line-height: 30px;
+    padding: 20px 0 40px 0;
+    font-size: 1.5rem;
+    text-shadow: -5px 2px 5px rgba(0,0,0,0.9);
+}
+
+#buttonscont {
+    display: flex;
+    gap: 1rem;
+}
+
+#buttonscont a {
+    background-color: var(--red);
+    border: 0;
+    transition: 0.2s;
+    cursor: pointer;
+    width: 180px;
+    height: 60px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    color: var(--off-white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+#buttonscont a:hover {
+    background-color: var(--intense-red);
+    transition: 0.5s;
+}
+
+#buttonscont .reserva {
+    background-color: #c73f3a5b;
+    border: 1px solid var(--red);
+    transition: 0.5s;
+}
+
+/* Sección intermediaria entre hero y Por qué */
+
+.inter {
+    position: absolute;
+    background-color: #0d1b2d;
+    border-radius: 10px;
+    padding: 1.5rem;
+    bottom: -90px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.inter ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inter ul li {
+    padding: 1rem;
+    display: flex;
+    font-size: 0.97rem;
+}
+
+.inter ul li i {
+    font-size: 5rem;
+    padding: 1rem;
+    color: var(--red);
+}
+
+.inter ul li h4 {
+    font-size: 3rem;
+    color: #DDDAC4;
+}
+
+.inter ul li p {
+    color: #DDDAC4;
+}
+
+/* Por qué */
+
+#porque {
+    height: 800px;
+    padding: 9rem 5rem 6rem 5rem;
+    background-color: #f7f4ef;
+    text-align: center;
+    color: #131620;
+}
+
+#porque h2 {
+    color: #202E50;
+    padding-bottom: 3rem;
+    font-size: 2.4rem;
+}
+
+#porque ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+#porque ul li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#porque ul li p {
+    font-size: 1.2rem;
+    padding-top: 0.8rem;
+    color: #131620;
+}
+
+#porque ul li h3 {
+    font-size: 1.6rem;
+    padding-bottom: 1rem;
+}
+
+#porque ul li i {
+    font-size: 5rem;
+    vertical-align: middle;
+    color: var(--red);
+    padding-bottom: 1rem;
+}
+
+/* Lugares imperdibles */
+
+#lugares {
+    height: 900px;
+    padding: 5rem;
+    background-image: url("../imagenes/fondolugares.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    text-align: center;
+}
+
+#lugares h2 {
+    font-size: 2.4rem;
+    padding-bottom: 3rem;
+}
+
+#lugares ul {
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+#lugares ul li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    text-align: start;
+    height: 500px;
+    padding: 2rem;
+}
+
+#lugares ul li h3 {
+    font-size: 2.3rem;
+    padding-bottom: 1rem;
+}
+
+#lugar1 {
+    background-image:
+        linear-gradient(0deg, #000000 0%, #0000001a 100%),
+        url("../imagenes/cards/lugar1.jpg");
+}
+
+#lugar2 {
+    background-image:
+        linear-gradient(0deg, #000000 0%, #0000001a 100%),
+        url("../imagenes/cards/lugar2.jpg");
+}
+
+#lugar3 {
+    background-image:
+        linear-gradient(0deg, #000000 0%, #0000001a 100%),
+        url("../imagenes/cards/lugar3.jpg");
+}
+
+.lugares-container {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+
+    /*Btn lugar*/
+
+.btn-lugar {
+    margin-top: 1rem;
+    padding: 0.6rem 1.4rem;
+    background-color: transparent;
+    border: 1px solid var(--off-white);
+    border-radius: 8px;
+    color: var(--off-white);
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.btn-lugar:hover {
+    background-color: var(--off-white);
+    color: var(--rich-black);
+}
+
+    /* Botón itinerario */
+
+#btnitinerario-container {
+    display: flex;
+    justify-content: center;
+    margin: 4rem 0 2rem 0;
+}
+
+#btnitinerario {
+    background-color: #c73f3a74;
+    border: 1px solid var(--red);
+    transition: 0.1s;
+    cursor: pointer;
+    width: 400px;
+    height: 60px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    color: var(--off-white);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+#btnitinerario:hover {
+    background-color: var(--intense-red);
+    transition: 0.5s;
+}
+
+/* Planes de excursiones */
+
+#excursiones {
+    padding: 4rem 0;
+    background-color: var(--dark-blue);
+    text-align: center;
+}
+
+#excursiones h2 {
+    font-size: 2.4rem;
+}
+
+#excursiones > .container > p {
+    font-size: 1.2rem;
+    padding: 1rem 0 1.6rem 0;
+}
+
+#excursiones ul {
+    text-align: left;
+}
+
+.img-container {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cards-excursiones {
+    background-color: var(--off-white);
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.266) 0px 1px 10px 5px;
+    padding: 0 !important;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; 
+    padding: 1.5rem;
+}
+
+.card-text .precios {
+    margin-top: auto;
+}
+
+.cards-excursiones h3 {
+    font-size: 2.6rem;
+    padding-bottom: 1rem;
+    color: var(--dark-blue);
+}
+
+.cards-excursiones p, .card-text ul {
+    color: var(--dark-blue);
+    font-size: 1.4rem;
+}
+
+.cards-excursiones p {
+    padding-bottom: 1rem;
+}
+
+.card-text ul {
+    list-style: disc inside;
+    padding-bottom: 1.5rem;
+}
+
+.card-text ul li {
+    padding-left: 1rem;
+}
+
+.precios p {
+    font-weight: 900;
+    font-size: 2.2rem;
+    padding: 0;
+}
+
+/* Botones */
+.btn-global {
+    background-color: var(--red);
+    color: var(--off-white);
+    border: none;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-global:hover {
+    background-color: var(--intense-red);
+    box-shadow: 0 0 12px var(--red);
+}
+
+/* Modificadores de tamaño */
+.btn-detalles {
+    width: 200px;
+    height: 60px;
+    font-size: 1.2rem;
+}
+
+.btn-cta {
+    width: 260px;
+    height: 80px;
+    font-size: 1.6rem;
+}
+
+
+/*Testimoño*/
+#testimonio { padding: 4rem 0; }
+#testimonio h2 { margin-bottom: 2rem; }
+#testimonio blockquote {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    border-left: 3px solid var(--red);
+    text-align: left;
+}
+#testimonio blockquote p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    font-style: italic;
+    color: var(--off-white);
+    margin-bottom: 1rem;
+}
+#testimonio blockquote cite {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--soft-grey);
+}
+
+/*CTA*/
+#cta {
+    padding: 5rem 0rem; 
+    background: url("../imagenes/fondolisto.jpg") center/cover no-repeat;
+    min-height: 300px;
+}
+
+.caja-cta {
+    width: 100%;
+    max-width: 1200px;
+    padding: 3rem 2rem;
+    background-color: rgba(0, 0, 0, 0.36);
+    backdrop-filter: blur(2px);
+    border-radius: 10px;
+    box-shadow: 0 0 20px 1px rgba(135, 165, 209, 0.44);
+}
+
+.caja-cta h2 {
+    font-size: 2.8rem;
+    padding-bottom: 2rem;
+}
+
+/* Footer */
+#footer {
+    background-color: #0d1b2d;
+    padding: 3rem 5rem;
+    color: var(--off-white);
+}
+
+#footer > ul {
+    justify-content: space-between;
+    padding-bottom: 2rem;
+    align-items: flex-start;
+}
+
+#footer > ul > li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+#footer > ul > li img {
+    margin-bottom: 0.5rem;
+}
+
+#footer > ul > li > p {
+    font-size: 1rem;
+    color: var(--soft-grey);
+}
+
+#footer > ul > li ul li a {
+    color: var(--off-white);
+    font-size: 1rem;
+}
+
+#footer > ul > li ul li a:hover {
+    color: #C2A86A;
+}
+
+#footer .social-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+#footer .social-links .links {
+    padding: 0.75rem;
+    border-radius: 50%;
+    background-color: var(--dark-grey);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+#footer .social-links .links:hover {
+    background-color: var(--red);
+}
+
+#footer .social-links .links a i {
+    font-size: 1.5rem;
+    display: flex;
+}
+
+#footer .copyright {
+    text-align: center;
+    color: var(--soft-grey);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--dark-blue);
+    padding-top: 1.5rem;
+}
+
+.copyright-noline {
+    text-align: center;
+    color: var(--soft-grey);
+    font-size: 0.9rem;
+    padding-top: 1.5rem;
+}
+/*Pagina de Guía del Viajero*/
+/*hero guía*/
+#hero-guia {
+    height: 100vh;
+}
+#hero-guia {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--rich-black);
+    position: relative;
+    overflow: hidden;
+}
+.hero-guia-imagen {
+    width: 1500px;
+    height: 1050px;
+    border-radius: 100% 90% 0% 100%;
+    overflow: hidden;
+    transform: translateY(140px) translateX(420px);
+}
+.hero-guia-imagen img {
+    width: 100%;
+    height: 100%;
+    object-position: bottom right;
+
+}
+.hero-guia-texto {
+    display: flex;
+    position: absolute;
+    background: linear-gradient(90deg, #131620 85%, #131620ce 90%,  #0fe6fa00 100%);
+    height: 100%;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    z-index: 2;
+}
+.hero-guia-subtitulo {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    transform: translatey(-50px) translatex(-20px);
+}
+.hero-guia-subtitulo #subpink {
+    color: var(--soft-pink);
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+#hero-guia h2 {
+    font-size: 10rem;
+    font-weight: 900;
+    line-height: 0.5;
+    color: var(--off-white);
+}
+#hero-guia h3 {
+    font-size: 4rem;
+    font-weight: 700;
+}
+#hero-guia p {
+    font-size: 1.25rem;
+    color: var(--off-white);
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+/*Contenido Guía del Viajero*/
+
+#guia-del-viajero {
+    background-color: var(--rich-black);
+    padding: 6rem;
+}
+#guia-del-viajero ul.row {
+
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card-link {
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    background-color: var(--dark-blue); 
+    border-radius: 15px; 
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.266) 0px 1px 10px 5px;
+    transition: transform 0.3s ease;
+    color: var(--off-white);
+}
+.card-link:hover {
+    transform: scale(1.05); 
+}
+
+.contenido-guia {
+    padding: 2rem; 
+
+}
+.contenido-guia h3 {
+    font-size: 2.5rem; 
+    margin-bottom: 1rem;
+}
+.contenido-guia p {
+    font-size: 1.2rem; 
+    line-height: 1.5;
+    max-width: 300px;
+    margin-bottom: 1rem;
+}
+.contenido-guia i {
+    font-size: 3rem; 
+    color: var(--soft-pink);
+    margin-top: 1rem;
+}
+
+#dato-curioso {
+    background-color: var(--dark-blue);
+    border-left: 4px solid var(--red);
+    padding: 2rem 0;
+}
+#dato-curioso .container {
+    max-width: 700px;
+}
+#dato-curioso h3 {
+    color: var(--off-white);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+#dato-curioso p {
+    color: var(--soft-grey);
+    line-height: 1.6;
+}
+
+#banner-contacto {
+    padding: 4rem;
+    background-image: url("../imagenes/cards/esencial.png");
+    background-size: cover;
+    background-position: center;
+
+}
+.contenido-contacto h3{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.contenido-contacto p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+.contenido-contacto {
+    margin-right: 6rem;
+
+}
+
+.contenedor-imagen {
+    width: 100%;
+    overflow: hidden;
+}
+
+.contenedor-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.btn {
+    background-color: var(--red);
+    border: 0;
+    transition: 0.2s;
+    cursor: pointer;
+    width: 220px;
+    height: 60px;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    color: var(--off-white);    
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#banner-contacto-content {      
+    background-color: #0000004a;
+    backdrop-filter: blur(2px);
+    justify-content: space-between;
+    align-items: center;
+    padding: 4rem;    
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.266) 0px 1px 10px 5px;
+}
+
+/*Pagina Excursiones*/
+/*hero*/
+
+#hero-excursiones{
+    height: 100%;
+    background-image: url("../imagenes/fondoimperdibles.jpg");
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    color: #fff;
+}
+#card-hero{
+    background-color: rgba(10, 12, 14, 0.55);   
+    backdrop-filter: blur(3px);
+    border-radius: 12px;
+    box-shadow: rgba(0,0,0,0.3) 0px 1px 10px 5px;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding: 2rem;
+    margin: 3rem;
+}
+#card-top #nored{ 
+    font-size: 4rem; 
+    font-weight: 700; 
+}
+#card-top #red-text{ 
+    font-size: 4rem; 
+    color: var(--red); 
+    font-weight: 700; 
+}
+#card-top p{ 
+    font-size: 1.5rem; 
+    margin-top: 0.5rem; 
+    line-height: 1.5; 
+    opacity: 0.9; 
+}
+#hero-excursiones li {
+    gap: 1rem;
+    align-items: flex-start;
+    padding: 0.5rem;
+}
+#card-hero .cont-hero-excursiones h3{
+    font-size: 1.8rem;
+    margin-bottom: 0.2rem; 
+}
+.icono{
+    width: 70px; 
+    height: 70px; 
+    flex-shrink:0;
+    border-radius: 50%;
+    background: rgba(192,69,59,0.25);
+    align-items:center; 
+    justify-content:center;
+    color: var(--red);
+    font-size: 2rem;
+}
+.cont-hero-excursiones p{ 
+    font-size: 1.5rem; 
+    opacity: 0.85; 
+    line-height: 1.4; 
+}
+#titulo-hero-excursiones {          
+    flex-direction: column;    
+    align-items: flex-end;
+    justify-content: center;
+    text-align: end;
+
+}
+#titulo-hero-excursiones h2{
+    font-size: 4rem;
+    text-shadow: 4px 4px 2px rgba(0,0,0,0.6);
+}
+
+/*Planes*/
+
+#elegidos{
+    background-color: #ffffff;
+    padding: 6rem;
+    z-index: 2;
+    color: var(--dark-blue);
+
+}
+#elegidos h2{
+    text-align:center;
+    font-size: 3rem;
+}
+#elegidos .container > p {
+    text-align:center;
+    margin-bottom: 2rem;
+}
+
+.cards-elegidos {
+    text-decoration: none;
+    background-color: var(--off-white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.266) 0px 1px 10px 5px;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+.cards-elegidos h3{
+    font-size: 1.8rem;
+}
+.cards-elegidos .text-interno ul li {
+    font-size: 1.2rem;
+}
+.cards-elegidos .text-interno .precio-boton h4 {
+    font-size: 1.8rem;
+    letter-spacing: -0.12rem;
+}
+.cards-elegidos .texto-interno p {
+    padding-top: 1rem;
+}
+.cards-elegidos:hover{
+    transform: translateY(-6px);
+}
+.imagenes-container {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+   
+}
+.imagenes-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.cards-elegidos .text-interno{
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-around   
+}
+.precio-boton{
+    align-items: center;
+    justify-content: space-between;
+}
+.btn-excursiones{
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    transition: filter 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+}
+.btn-excursiones:hover{
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+.btn-green{ background-color: #3f8f5f; }
+.btn-blue{  background-color: #2f6fed; }
+.btn-red{   background-color: #c0453b; }
+.btn-dark{  background-color: #1b2436; }
+.text-interno ul{
+    margin: 0.5rem 0 1rem;
+    padding-left: 1.4rem; 
+}
+.text-interno ul li{
+    position: relative;
+    padding-left: 1.1rem;
+    font-size: 0.9rem;
+}
+
+/*Itinerario*/
+
+#itinerarios {
+    background-image: linear-gradient(0deg, #0d1b2d 0%, #000000a6 100%), url("../imagenes/itinerario.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 100%;
+    width: 100%;
+    padding: 6rem 2rem;
+}
+.itinerarios-titulo {
+    max-width: 620px;
+    margin-bottom: 3rem;
+}
+.itinerarios-titulo h2 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+.itinerarios-titulo p { font-size: 1.5rem; }
+#tarjeta-verde {
+    background: linear-gradient(142deg, rgba(26, 36, 45, 0.8) 0%, rgba(34, 60, 45, 0.9) 100%);    
+    backdrop-filter: blur(10px); 
+    border-radius: 15px;
+    overflow: hidden; 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    list-style: none;
+    margin-bottom: 2rem;
+}
+#tarjeta-azul {
+    background: linear-gradient(142deg, rgba(26, 36, 45, 0.8) 0%, rgba(34, 43, 60, 0.9) 100%);
+    backdrop-filter: blur(10px); 
+    border-radius: 15px;
+    overflow: hidden; 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    list-style: none;
+    margin-bottom: 2rem;
+}
+#tarjeta-roja {
+    background: linear-gradient(142deg, rgba(45, 26, 38, 0.8) 0%, rgba(60, 34, 34, 0.9) 100%);
+    backdrop-filter: blur(10px); 
+    border-radius: 15px;
+    overflow: hidden; 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    list-style: none;
+    margin-bottom: 2rem;
+}
+.header-verde {
+    background-color: #498846;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-rojo {
+    background-color: #C73E3A;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+    align-items: center;    
+}
+.header-azul {
+    background-color: #1C5B8D;
+    padding: 1rem 2rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.titulo-flex {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.titulo-flex i {
+    font-size: 3rem;
+}
+.titulo-flex h3 { 
+    margin: 0; 
+    font-size: 1.5rem; 
+}
+.header-verde p { 
+    margin: 0; 
+    opacity: 0.9; 
+}
+
+
+.cuerpo-tarjeta {
+    display: flex;
+    padding: 2rem;
+    gap: 2rem; 
+}
+.flex-columna {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.col-izq { flex: 1; }
+.col-centro { flex: 2; }
+.col-der { flex: 1; }
+
+.img-itinerario {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.lista-pasos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+}
+.flex-paso {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0.3rem;  
+}
+
+.texto-paso h4 { margin: 0 0 0.5rem 0; 
+    font-size: 1.4rem; 
+}
+.texto-paso p {  
+    opacity: 0.8; 
+}
+.tiempo-paso { 
+    font-size: 0.8rem; 
+    opacity: 0.7; 
+    white-space: nowrap; 
+}
+
+.caja-info-extra, .caja-precio {
+    border: 1px solid rgba(255, 255, 255, 0.2); 
+    border-radius: 10px;
+    padding: 1.2rem;
+}
+.caja-info-extra h4 { 
+    margin: 0 0 1rem 0; 
+    font-size: 1.2rem; 
+}
+.caja-info-extra .mt-2 { margin-top: 1.5rem; }
+.caja-info-extra ul {   
+    opacity: 0.8;  
+    line-height: 1.8;
+}
+
+.caja-precio {
+    justify-content: space-between;
+    align-items: center;
+}
+.texto-precio h4 { margin: 0; 
+    font-size: 1.3rem; 
+}
+.texto-precio p { margin: 0; 
+    font-size: 0.8rem; 
+    opacity: 0.8; 
+}
+.btn-mapa {
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-reservar {
+    color: white;
+    padding: 0.8rem 0.5rem;
+    margin: 0.1rem 0.1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    
+}
+
+.btn-mapa-verde { background-color: #559652;}
+.btn-mapa-rojo { background-color: #C73E3A;}
+.btn-mapa-azul { background-color: #1C5B8D;}
+
+.btn-reservar-verde { background-color: #559652;}
+.btn-reservar-rojo { background-color: #C73E3A;}
+.btn-reservar-azul { background-color: #1C5B8D;}
+
+/*Pagina reserva online/contacto*/
+#contacto {
+    background-image: linear-gradient(0deg, #0d1b2d 0%, #000000a6 100%), url("../imagenes/fondoimperdibles.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    justify-content: center;
+    height: 120vh;
+}
+
+.contacto-form {
+    gap: 2rem;
+    padding: 2rem;
+    border-radius: 20px;
+    background-color: #00000049;
+    backdrop-filter: blur(3px);
+    width: 100%;
+    flex-wrap: wrap;
+    height: 95%;
+}
+.contacto-info h2 {
+    font-size: 3rem;
+}
+
+.contacto-info p {
+    font-size: 1.25rem;
+}
+.contacto-info {
+    padding: 2rem;
+}
+.contacto-info ul {
+    padding-left: 1rem;
+    padding-top: 1rem ;
+}
+.contacto-info iframe {
+    margin-top: 2rem;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px rgba(100, 100, 100, 0.6);
+}
+
+#genero {
+    display: block;
+    
+}
+
+.fila {
+    display: flex;
+    gap: 1rem;
+}
+
+.fila .campo {
+    flex: 1;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    text-align: left;
+}
+
+.campo label {
+    font-size: 1rem;
+    color: #ffffffcc;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #ffffff33;
+    background-color: #1c09098f;
+    backdrop-filter: blur(2px);
+    color: #fff;
+}
+
+button { 
+    background-color: #c73f3a5b;
+    border: 1px solid var(--red);
+    transition: 0.2s;
+    cursor: pointer;
+    width: 180px;
+    height: 50px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 10px;
+    color: var(--off-white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+button:hover {
+    background-color: var(--intense-red);
+    transition: 0.5s;
+}
+
+/*gracias;)*/
+
+#gracias {
+    background-image: linear-gradient(0deg, #0d1b2d 0%, #000000a6 100%), url("../imagenes/fondohero.png");    
+    height: 100vh;
+  
+}
+#gracias #container {
+    justify-content: center;  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;    
+}
+#gracias div h2 {
+    font-size: 3rem;
+}
+#gracias div p {
+    font-size: 1.25rem;
+}
+#gracias div a {
+    padding: 1rem;
+    margin-top: 2rem;
+}
+#gracias div {
+    height: 90%;
+    width: 90%;
+    padding: 2rem;
+    background-color: #0000005c;
+    backdrop-filter: blur(2px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 20px 1px #87a5d170;
+}
+
+/*Ajustes Generales*/
+
+a {
+    text-decoration: none;
+    color: rgb(231, 231, 231);
+}
+
+a:hover { color: var(--soft-pink); }
+
+ul li {
+    text-decoration: none;
+    list-style: none;
+}
+
+.to-top {
+    position: fixed;
+    bottom: 100px;
+    right: 100px;
+    width: 64px;
+    height: 64px;
+    background-color: var(--dark-grey);
+    align-content: center;
+    text-align: center;
+    color: var(--off-white);
+    border-radius: 50%;
+    overflow: hidden; 
+    transition: transform 0.3s ease;
+}
+.to-top i { font-size: xx-large; }
+.to-top::after {
+    content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #972b2549;
+  opacity: 0; 
+  transition: opacity 0.3s ease;
+}
+.to-top:hover {
+  transform: scale(1.05); 
+}
+.to-top:hover::after {
+  opacity: 1; 
+}
+
+.nav-hero {
+    margin-top: -130px; 
+    padding-top: 150px;
+}
+
+
+
+
+/* Sistema de grilla */
+.hidden { display: none; }
+.flex { display: flex; }
+.flex-columna {
+    display: flex;
+    flex-direction: column;
+}
+.container  {
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.align-items-center    { align-items: center;     }
+.justify-content-center { justify-content: center; }
+
+[class*='col-'] { padding: 0.75rem; }
+
+.col-1  { width: 8.3333%  }
+.col-2  { width: 16.6667% }
+.col-3  { width: 25%      }
+.col-4  { width: 33.3333% }
+.col-5  { width: 41.6667% }
+.col-6  { width: 50%      }
+.col-7  { width: 58.3333% }
+.col-8  { width: 66.6667% }
+.col-9  { width: 75%      }
+.col-10 { width: 83.3333% }
+.col-11 { width: 91.6667% }
+.col-12 { width: 100%     }
+
+/* Margin */
+.m-1 { margin: 1rem; }
+.m-2 { margin: 2rem; }
+.m-3 { margin: 3rem; }
+
+.mx-1 { margin: 0 1rem; }
+.mx-2 { margin: 0 2rem; }
+.mx-3 { margin: 0 3rem; }
+
+.my-1 { margin: 1rem 0; }
+.my-2 { margin: 2rem 0; }
+.my-3 { margin: 3rem 0; }
+
+/* Padding */
+
+.p-1  { padding: 1rem; }
+.p-2  { padding: 2rem; }
+.p-3  { padding: 3rem; }
+
+.px-1 { padding: 0 1rem; }
+.px-2 { padding: 0 2rem; }
+.px-3 { padding: 0 3rem; }
+
+.py-1 { padding: 1rem 0; }
+.py-2 { padding: 2rem 0; }
+.py-3 { padding: 3rem 0; }
+
+.pb-1 {padding: 0rem 0rem 1rem 0rem;}
+.pb-2 {padding: 0rem 0rem 2rem 0rem;}
+.pb-3 {padding: 0rem 0rem 3rem 0rem;}
+
+/* Gap */
+
+.gap-1 { gap: 1rem; }
+.gap-2 { gap: 2rem; }
+.gap-3 { gap: 3rem; }
+
+/* Posición */
+
+.p-relative  { position: relative;  }
+.p-absolute  { position: absolute; }
+.p-static    { position: static;   }
+
+/* Ancho y alto */
+
+.w-100 { width: 100%; }
+.w-75  { width: 75%;  }
+.w-50  { width: 50%;  }
+.w-25  { width: 25%;  }
+
+.h-100 { height: 100%; }
+.h-75  { height: 75%;  }
+.h-50  { height: 50%;  }
+.h-25  { height: 25%;  }
+
+/*Monitores (de 1366px a 1280px)*/
+
+@media screen and (max-width: 1366px) {
+
+    #inicio {
+        padding: 8rem 4rem;
+    }
+    #inicio #herotokyo h2 {
+        font-size: 5.5rem;
+        letter-spacing: 6px;
+    }
+    .hero-guia-imagen {
+        width: 1000px;
+        height: 720px;
+        transform: translateY(90px) translateX(180px);
+    }
+    #hero-guia h2 {
+        font-size: 7.5rem;
+    }
+    #hero-guia h3 {
+        font-size: 3rem;
+    }
+    #hero-guia p {
+        max-width: 340px;
+    }
+}
+
+/* Tablet (768px) */
+
+@media screen and (max-width: 768px) {
+
+    /* general: mismo criterio que en mobile (apilar en columna),
+       con valores intermedios. Ver nota al final sobre por qué. */
+    .row, .flex { flex-direction: column; }
+    [class*='col-'] { width: 100%; }
+    .container { padding: 0 1.5rem; }
+    #porque ul,
+    .inter ul,
+    .fila,
+    #buttonscont { flex-direction: column; }
+
+    .nav-hero {
+        margin-top: -150px;
+        padding-top: 140px;
+    }
+
+    /* Menú hamburguesa: se activa desde acá.
+       El nav de desktop (logo + 4 links) no entra cómodo en 768px. */
+    label[for="menu-toggle"] {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        font-size: 1.5rem;
+        cursor: pointer;
+        background-color: var(--dark-blue);
+        height: 54px;
+        width: 54px;
+        border-radius: 8px;
+    }
+    label i {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #main-header .main-navegation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--rich-black);
+        padding: 1rem;
+        z-index: 150;
+    }
+    #menu-toggle:checked ~ .main-navegation { display: block; }
+    #main-header .main-navegation ul {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+    #main-header .container {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+    #main-header .container label { margin-left: 1rem; }
+    #main-header .container #logo { width: 220px; }
+
+    /* Hero index: mismo bug de fondo que ya vimos (#inicio en fila
+       con un div vacío al lado), solo que acá el margen de maniobra
+       es todavía menor que a 1366px. Se apila directamente. */
+    #herotokyo {
+        transform: none;
+        padding: 1.5rem;
+    }
+    #inicio {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        padding: 3rem 2rem;
+        padding-top: 12rem;
+    }
+    #inicio #herotokyo h2 { font-size: 5rem; letter-spacing: 4px; }
+    #inicio #herotokyo article h3 { font-size: 1.8rem; }
+    #inicio #herotokyo article #texto1 {
+        font-size: 1.1rem;
+        padding: 15px 0 25px 0;
+    }
+    #buttonscont a { width: 100%; }
+    #herotokyo .col-3 { width: 100% !important; max-width: 100%; }
+
+    /* Barra de stats: en vez de ocultarla (como en mobile), acá
+       entra bien pasándola a flujo normal en vez de absolute */
+    .inter {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: 2rem;
+    }
+    .inter ul li { justify-content: center; }
+
+    /* Por qué / Lugares */
+    #porque { height: auto; padding: 4rem 1.5rem; }
+    #porque h2 { font-size: 2rem; }
+    #lugares { height: auto; padding: 4rem 1.5rem; }
+    #lugares h2 { font-size: 2rem; }
+    #lugares ul li { height: 350px; }
+
+    /* Excursiones (home) */
+    .img-container, .imagenes-container { height: 220px; }
+
+    /* CTA */
+    .caja-cta { width: 100%; }
+
+    /* Footer */
+    #footer { padding: 3rem 1.5rem; }
+    #footer > ul {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+    #footer > ul > li { align-items: center; }
+    #footer .rapidos { display: none !important; }
+
+    /* Guía del viajero (informacion.html) */
+    #hero-guia { height: auto; min-height: 100vh; }
+    #hero-guia .container {
+        flex-direction: column;
+        padding: 6rem 0 3rem;
+        text-align: center;
+    }
+    .hero-guia-texto {
+        position: relative;
+        background: none;
+        height: auto;
+        align-items: center;
+        padding: 0 1.5rem;
+    }
+    .hero-guia-subtitulo { transform: none; }
+    .hero-guia-imagen {
+        position: relative;
+        width: 100%;
+        max-width: 500px;
+        height: 350px;
+        border-radius: 20px;
+        transform: none;
+        margin-top: 2rem;
+    }
+    #hero-guia h2 { font-size: 5rem; line-height: 1; }
+    #hero-guia h3 { font-size: 2.2rem; }
+    #hero-guia p { max-width: 100%; margin: 0 auto; }
+
+    #guia-del-viajero { padding: 4rem 1.5rem; }
+    .card-link { flex-direction: column; }
+    .card-link .w-50 { width: 100%; }
+    #banner-contacto { padding: 3rem 1.5rem; }
+    #banner-contacto-content {
+        flex-direction: column;
+        padding: 2rem;
+        text-align: center;
+    }
+    .contenido-contacto { margin-right: 0; margin-bottom: 2rem; }
+
+    /* Excursiones (itinerario.html) */
+    #hero-excursiones { height: auto; padding: 8rem 0 4rem; }
+    #hero-excursiones .container { flex-direction: column; }
+    #card-hero { margin: 1rem 0; order: 2; }
+    #titulo-hero-excursiones {
+        order: 1;
+        align-items: center;
+        text-align: center;
+    }
+    #titulo-hero-excursiones h2 { font-size: 3rem; }
+    #elegidos { padding: 4rem 1.5rem; }
+    #itinerarios { padding: 4rem 1.5rem; }
+    .cuerpo-tarjeta { flex-direction: column; }
+
+    /* Formulario / Contacto */
+    #contacto { height: auto; padding: 10rem 1rem 3rem; }
+    .contacto-form { flex-direction: column; height: auto; }
+    .contacto-info h2 { font-size: 2.5rem; }
+
+    /* Gracias */
+    #gracias { height: auto; padding: 10rem 1.5rem 3rem; }
+}
+
+/* Mobile (de 480px a 320px)*/
+
+@media screen and (max-width: 480px) {
+
+    /* general */
+    .row, .flex { flex-direction: column; }
+    [class*='col-'] { width: 100%; }
+    .container { padding: 0 1rem; }
+    #porque ul,
+    .inter ul,
+    .fila,
+    #buttonscont { flex-direction: column; }
+    .nav-hero {
+    margin-top: -180px; 
+    padding-top: 130px;    
+    }
+    /* Menú hamburguesa */
+    label[for="menu-toggle"] {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        font-size: 1.5rem;
+        cursor: pointer;
+        background-color: var(--dark-blue);
+        height: 50px;
+        width: 50px;
+        border-radius: 8px;
+    }
+    label i {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #main-header {
+        position: sticky;
+        z-index: 100;
+        top: 0;
+    }
+    #main-header .main-navegation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--rich-black);
+        padding: 0.2rem;
+        z-index: 150;
+    }
+    #menu-toggle:checked ~ .main-navegation { display: block; }
+    #main-header .main-navegation ul {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+        padding: 1rem;
+    }
+    #main-header .container {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    }
+    #main-header .container label {
+        margin-left: 2rem;
+        padding: 1rem;
+        justify-content: center;
+        align-items: center;
+    }
+    #main-header .container #logo { width: 190px; }
+    #main-header { 
+        padding: 0.3rem 0; 
+        display: flex;
+    }
+    
+    /* index hero*/
+    #herotokyo { 
+        transform: none; 
+        padding: 1.25rem;
+       
+    }
+    #inicio {
+        display: flex; 
+        flex-direction: column; 
+        width: 100%;
+        height: 100%;
+        padding: 2rem;
+        padding-top: 15rem;
+    }
+    #inicio #herotokyo h2 { 
+        font-size: 4rem; 
+        letter-spacing: 1px; 
+    }
+    #inicio #herotokyo article h3 { font-size: 1.5rem; }
+    #inicio #herotokyo article #texto1 { 
+        font-size: 0rem;
+        padding: 0; 
+    }
+    #buttonscont a { width: 100%; }
+    #herotokyo .col-3 {
+        width: 100% !important; 
+        max-width: 100%; 
+    }
+
+    /*Inter*/
+    .inter { display: none !important; }
+
+    /* Por qué / Lugares */
+    #porque { 
+        height: auto; 
+        padding: 3rem 1rem; 
+    }
+    #porque h2 { font-size: 1.6rem; }
+    #lugares { 
+        height: auto; 
+        padding: 3rem 1rem; 
+    }
+    #lugares h2 { font-size: 1.6rem; }
+    #lugares ul li { 
+        height: 300px; 
+        padding: 1.25rem; 
+    }
+    #lugares ul li h3 { font-size: 1.7rem; }
+    #btnitinerario { width: 100%; }
+
+    /* Excursiones (home) */
+    .img-container, .imagenes-container { height: 190px; }
+    .cards-excursiones h3 { font-size: 2rem; }
+    .cards-excursiones p, .card-text ul { font-size: 1.3rem; }
+    .precios p { font-size: 2.2rem; }
+    .btn-detalles { width: 100%; }
+
+    /* CTA */
+    .caja-cta { 
+        width: 90%;
+        padding: 2rem 1rem 2rem 1rem;
+    }
+    .caja-cta h2 { 
+        font-size: 2rem; 
+        text-align: center;
+    }
+    .btn-cta { width: 90%; }
+
+    /* Footer */
+    #footer { padding: 1rem; }
+    #footer > ul {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+        padding-bottom: 2rem;
+    }
+    #footer > ul > li {
+        align-items: center;
+        width: 100%;
+    }
+    #footer > ul > li img {
+        display: block;
+        width: auto;
+        height: auto;
+        margin: 0.6rem;
+    }
+    #footer > ul > li ul { align-items: center; }
+    #footer ul li p { text-align: center; }
+    #footer ul li a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+    }
+    #footer ul li { padding: 0; }
+    #footer .rapidos { display: none; }
+    #footer .social-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 2rem 0 1rem 0;
+    }
+
+    /* Guía del viajero */
+    #hero-guia { 
+        height: auto;
+        width: auto; 
+        background: url("../imagenes/heroguia1.jpg");
+    }
+    .hero-guia-imagen { display: none; }
+    #hero-guia .container {
+        backdrop-filter: blur(4px) brightness(40%);
+        display: flex;
+        justify-content: center;
+        padding: 1rem;
+        height: 100vh;
+    }
+    .hero-guia-texto {
+        position: relative; 
+        background: none;
+        height: auto; 
+        align-items: center; 
+    }
+    .contenido-guia h3 { font-size: 1.8rem; }
+    .hero-guia-subtitulo { 
+        transform: none; 
+        padding-top: 2rem;
+        padding-bottom: 0rem;
+    }
+    #subpink { padding-top: 0 !important; }
+    #hero-guia h2 { 
+        font-size: 6rem; 
+        line-height: 1; 
+    }
+    #hero-guia h3 { font-size: 2.1rem; }
+    #hero-guia p { 
+        font-size: 1rem; 
+        max-width: 80%;
+        text-align: center;
+    }
+
+    #guia-del-viajero { padding: 3rem 1rem; }
+    .card-link { flex-direction: column; }
+    .card-link .w-50 { width: 100%; }
+    .contenido-guia p { max-width: 100%; }
+    #banner-contacto { padding: 2rem 1rem; }
+    #banner-contacto-content { padding: 1.5rem; }
+    .contenido-contacto { 
+        margin-right: 0; 
+        text-align: center; 
+    }
+
+    /* Excursiones (itinerario.html) */
+    #hero-excursiones {
+        width: auto;
+        height: auto;
+        padding-top: 12rem;
+    }
+    #card-hero {
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        order: 2;
+        padding: 0.5rem;
+    }
+    #card-top { padding: 1rem; }
+    #card-hero #card-top p { font-size: 1.1rem; }
+    #card-hero .cont-hero-excursiones h3 { font-size: 1.4rem; }
+    .cont-hero-excursiones p { font-size: 1.1rem; }
+    #hero-excursiones .container ul li {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    #titulo-hero-excursiones .btn {
+        width: 70%;
+        font-size: 1.2rem;
+        margin: 1rem;
+        padding: 1.4rem;
+    }
+    .icono {
+        width: auto;
+        flex-shrink: 0;
+        padding: 1rem; 
+    }
+    .cont-hero-excursiones {
+        width: 80%;
+        padding: 0.2rem;
+    }
+    #card-top #nored, #card-top #red-text { font-size: 2.2rem; }
+    #titulo-hero-excursiones { 
+        align-items: center; 
+        text-align: center;         
+        order: 1; 
+        background: #202e506f;
+        border-radius: 10px;
+        backdrop-filter: blur(2px);
+    }
+    #titulo-hero-excursiones h2 { font-size: 1.8rem; }
+    #elegidos { padding: 3rem 0.2rem; }
+    .precio-boton { text-align: center; }
+    #elegidos h2 { font-size: 1.7rem; }
+    #itinerarios {
+        height: auto; 
+        width: auto;
+    }
+    .itinerarios-titulo h2 { font-size: 2rem; }
+    .itinerarios-titulo p { font-size: 1rem; }
+    .caja-precio { text-align: center; }
+    .caja-precio .texto-precio h4 { font-size: 1.8rem; }
+    .caja-precio .texto-precio p { font-size: 1.3rem; }
+    .texto-precio { padding: 1rem; }
+    #itinerarios {
+        padding: 3rem 1rem;
+    }
+    #itinerarios ul li .cuerpo-tarjeta { padding: 1rem 0.1rem; }
+
+    /* Contacto / formulario */
+    #contacto { 
+        height: 100%;
+        width: 100%; 
+        padding: 15rem 0 3rem;
+    }
+
+    .campo { width: 100%; }
+
+    .contacto-info { align-items: center; }
+    .contacto-info h2 { 
+        font-size: 3rem; 
+        padding-bottom: 2rem;
+    }
+    .contacto-info iframe { 
+        height: 220px;
+        width: 100%; 
+    }
+    button { width: 100%; }
+
+    /* Gracias */
+    #gracias { 
+        background-image: url("../imagenes/fondohero.png");    
+        height: 100%;
+        width: 100%;
+        padding: 13rem 1rem 3rem;
+    }
+    #gracias div { 
+        width: 100%; 
+        height: 100%; 
+        padding: 1.5rem;
+        box-shadow: none;
+        background: none;    
+    }
+    #gracias div h2 { 
+        font-size: 2.8rem; 
+        padding-bottom: 1rem;
+    }
+    #gracias div p { font-size: 1.1rem; }
+    #gracias iframe { 
+        width: 100%; 
+        height: 200px; 
+    }
+
+    /* Botón reserva usado suelto en gracias.html */
+    .btn-reserva { height: auto; min-height: 60px; padding: 0.5rem 1rem; }
+
+    .to-top { 
+        bottom: 0rem;
+        right: 0rem;
+        z-index: 200;
+    }
+}
+
+
