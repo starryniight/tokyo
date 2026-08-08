@@ -24,15 +24,15 @@ Páginas incluidas:
 - Publicado con GitHub Pages
 
 -- Estructura del proyecto
-├── index.html
-├── informacion.html
-├── itinerario.html
-├── formulario.html
-├── gracias.html
-├── css/
-├── imagenes/
-├── fonts/
-└── torii-gate.svg
+- index.html
+- informacion.html
+- itinerario.html
+- formulario.html
+- gracias.html
+- css/
+- imagenes/
+- fonts/
+- torii-gate.svg
 
 -- Autor
 
